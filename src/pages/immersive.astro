@@ -6,48 +6,84 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
 <Layout title="Immersive Writing">
     <header>
         <div class="container nav-wrapper">
-            <a href={baseUrl} class="logo" style="font-family: 'Orbitron';"
-                >[ Back to Home ]</a
-            >
+            <a href={baseUrl} class="logo" style="font-family: 'Orbitron';">
+                [ Back to Home ]
+            </a>
             <nav>
-                <a href={import.meta.env.BASE_URL.replace(/\/$/, "") + "/About"}
-                    >About</a
+                <a
+                    href={
+                        import.meta.env.BASE_URL.replace(/\/$/, "") + "/About"
+                    }
                 >
+                    About
+                </a>
                 <div id="headerfeature">
                     <button id="feature_pulldown">Features</button>
                     <div id="feature_menu" class="hidden">
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/immersive"}
-                            class="feature_item">没入感と縦書き</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/immersive"
+                            }
+                            class="feature_item"
                         >
+                            没入感と縦書き
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/AI"}
-                            class="feature_item">多彩なAI機能</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/AI"
+                            }
+                            class="feature_item"
                         >
+                            多彩なAI機能
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/Customize"}
-                            class="feature_item">自由な画面デザイン</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Customize"
+                            }
+                            class="feature_item"
                         >
+                            自由な画面デザイン
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/Markdown"}
-                            class="feature_item">開発関連機能</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Markdown"
+                            }
+                            class="feature_item"
                         >
+                            Markdown/HTML編集
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                            "/IdeaProcessor"}
-                            class="feature_item">アイデアプロセッサ</a
-                                                                >
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Coding"
+                            }
+                            class="feature_item"
+                        >
+                            開発関連機能
+                        </a>
+                        <a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/IdeaProcessor"
+                            }
+                            class="feature_item"
+                        >
+                            アイデアプロセッサ
+                        </a>
                     </div>
                 </div>
+                <a href="https://github.com/DroicheadNua/MirrorShard_2/releases/latest">
+                    Download
+                </a>
                 <a
-                    href="https://github.com/DroicheadNua/MirrorShard_2/releases/latest"
-                    >Download</a
+                    href={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/docs/`}
                 >
-                <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/docs/`}>Docs</a>
+                    Docs
+                </a>
                 <a href={`${baseUrl}/Blog/`}>Blog</a>
             </nav>
         </div>
@@ -75,9 +111,21 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
                 </div>
                 <div class="card">
                     <h3>Export</h3>
-                    <p>プリンタでの印刷の他、EPUB・DOCX・PDF・HTMLでの出力に対応。</p>
+                    <p>
+                        プリンタでの印刷の他、EPUB・DOCX・PDF・HTMLでの出力に対応。
+                    </p>
                     <p>（※縦書きは印刷不可、EPUB・HTMLのみ対応）</p>
                     <img src={`${baseUrl}/img/immersive06.jpg`} alt="im06" />
+                </div>
+                <div class="card">
+                    <h3>Ruby Button</h3>
+                    <p>
+                        ver1.4.0より、アウトラインペインの上部に執筆支援用のUIボタンを設置。
+                    </p>
+                    <p>
+                        ルビ・ダッシュ・三点リーダーをワンボタンで入力可能に。
+                    </p>
+                    <img src={`${baseUrl}/img/rubybutton.jpg`} alt="im06" />
                 </div>
             </div>
             <div class="right-piller">
@@ -106,6 +154,7 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
                     <p>
                         また、編集中の見出し以外を隠すスポットライトモードで、目前のタスクに集中できます。
                     </p>
+                    <p>（※Linuxではスポットライトモードは無効）</p>
                     <img src={`${baseUrl}/img/immersive05.jpg`} alt="im05" />
                 </div>
                 <div class="card">
@@ -146,7 +195,7 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
 <script>
     document.addEventListener("astro:page-load", () => {
         const featurepulldown = document.querySelector(
-            "header #feature_pulldown"
+            "header #feature_pulldown",
         );
         const featuremenu = document.querySelector("header #feature_menu");
 

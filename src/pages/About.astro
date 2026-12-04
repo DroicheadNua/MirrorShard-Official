@@ -6,48 +6,84 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
 <Layout title="About MirrorShard 2">
     <header>
         <div class="container nav-wrapper">
-            <a href={baseUrl} class="logo" style="font-family: 'Orbitron';"
-                >[ Back to Home ]</a
-            >
+            <a href={baseUrl} class="logo" style="font-family: 'Orbitron';">
+                [ Back to Home ]
+            </a>
             <nav>
-                <a href={import.meta.env.BASE_URL.replace(/\/$/, "") + "/About"}
-                    >About</a
+                <a
+                    href={
+                        import.meta.env.BASE_URL.replace(/\/$/, "") + "/About"
+                    }
                 >
+                    About
+                </a>
                 <div id="headerfeature">
                     <button id="feature_pulldown">Features</button>
                     <div id="feature_menu" class="hidden">
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/immersive"}
-                            class="feature_item">没入感と縦書き</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/immersive"
+                            }
+                            class="feature_item"
                         >
+                            没入感と縦書き
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/AI"}
-                            class="feature_item">多彩なAI機能</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/AI"
+                            }
+                            class="feature_item"
                         >
+                            多彩なAI機能
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/Customize"}
-                            class="feature_item">自由な画面デザイン</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Customize"
+                            }
+                            class="feature_item"
                         >
+                            自由な画面デザイン
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                            "/Markdown"}
-                            class="feature_item">開発関連機能</a
-                                                                  >
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Markdown"
+                            }
+                            class="feature_item"
+                        >
+                            Markdown/HTML編集
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                            "/IdeaProcessor"}
-                            class="feature_item">アイデアプロセッサ</a
-                                                              >
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Coding"
+                            }
+                            class="feature_item"
+                        >
+                            開発関連機能
+                        </a>
+                        <a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/IdeaProcessor"
+                            }
+                            class="feature_item"
+                        >
+                            アイデアプロセッサ
+                        </a>
                     </div>
                 </div>
+                <a href="https://github.com/DroicheadNua/MirrorShard_2/releases/latest">
+                    Download
+                </a>
                 <a
-                    href="https://github.com/DroicheadNua/MirrorShard_2/releases/latest"
-                    >Download</a
+                    href={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/docs/`}
                 >
-                <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/docs/`}>Docs</a>
+                    Docs
+                </a>
                 <a href={`${baseUrl}/Blog/`}>Blog</a>
             </nav>
         </div>
@@ -70,9 +106,10 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
                         target="_blank"
                         rel="noopener noreferrer"
                         style="font-style: italic;text-decoration: underline"
-                        >シンプル・ミニマルで禅の境地
-                        ～小説執筆に特化したWin/Mac向けエディター「MirrorShard」</a
                     >
+                        シンプル・ミニマルで禅の境地
+                        ～小説執筆に特化したWin/Mac向けエディター「MirrorShard」
+                    </a>
                     <br />
                     <br />
                     <a
@@ -80,15 +117,18 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
                         target="_blank"
                         rel="noopener noreferrer"
                         style="font-style: italic;text-decoration: underline"
-                        >小説執筆のためのテキストエディター「MirrorShard」にAIチャット機能、v1.5.0が公開</a
                     >
+                        小説執筆のためのテキストエディター「MirrorShard」にAIチャット機能、v1.5.0が公開
+                    </a>
                     <img src={`${baseUrl}/img/electron01.jpg`} alt="sc03" />
+                    <p>※現在は実行ファイルの配布を停止しています。</p>
                     <div class="cta-buttons">
                         <a
-                            href="https://github.com/DroicheadNua/MirrorShard/releases/latest"
+                            href="https://github.com/DroicheadNua/MirrorShard"
                             class="btn primary"
-                            >MirrorShard（前作）のダウンロードはこちら</a
                         >
+                            リポジトリはこちら
+                        </a>
                     </div>
                 </div>
             </div>
@@ -110,7 +150,8 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
                     <h3 style="font-family: 'M PLUS 1p'">注意事項</h3>
                     <p>
                         ・エンコードは原則として、UTF-8 (BOMなし)
-                        での利用を強く推奨します。<br />
+                        での利用を強く推奨します。
+                        <br />
                         ・縦書きでのエクスポートにはPandocのインストールが必要です（横書きは不要）
                     </p>
                     <h3 style="font-family: 'M PLUS 1p'">免責事項</h3>
@@ -123,10 +164,11 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
                     </p>
                     <h3 style="font-family: 'M PLUS 1p'">ライセンス</h3>
                     <p>
-                        本ソフトウェアは<a
-                            href="https://github.com/DroicheadNua/MirrorShard_2/blob/main/LICENSE"
-                            >MITライセンス</a
-                        >のもとで公開されています。
+                        本ソフトウェアは
+                        <a href="https://github.com/DroicheadNua/MirrorShard_2/blob/main/LICENSE">
+                            MITライセンス
+                        </a>
+                        のもとで公開されています。
                     </p>
                 </div>
             </div>
@@ -192,7 +234,7 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
 <script>
     document.addEventListener("astro:page-load", () => {
         const featurepulldown = document.querySelector(
-            "header #feature_pulldown"
+            "header #feature_pulldown",
         );
         const featuremenu = document.querySelector("header #feature_menu");
 

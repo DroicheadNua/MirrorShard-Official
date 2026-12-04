@@ -9,48 +9,84 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
     <!-- ヘッダー -->
     <header>
         <div class="container nav-wrapper">
-            <a href={baseUrl} class="logo" style="font-family: 'Orbitron';"
-                >MirrorShard 2 Official Site</a
-                                                >
+            <a href={baseUrl} class="logo" style="font-family: 'Orbitron';">
+                MirrorShard 2 Official Site
+            </a>
             <nav>
-                <a href={import.meta.env.BASE_URL.replace(/\/$/, "") + "/About"}
-                    >About</a
-                              >
+                <a
+                    href={
+                        import.meta.env.BASE_URL.replace(/\/$/, "") + "/About"
+                    }
+                >
+                    About
+                </a>
                 <div id="headerfeature">
                     <button id="feature_pulldown">Features</button>
                     <div id="feature_menu" class="hidden">
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                            "/immersive"}
-                            class="feature_item">没入感と縦書き</a
-                                                            >
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/immersive"
+                            }
+                            class="feature_item"
+                        >
+                            没入感と縦書き
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                            "/AI"}
-                            class="feature_item">多彩なAI機能</a
-                                                            >
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/AI"
+                            }
+                            class="feature_item"
+                        >
+                            多彩なAI機能
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                            "/Customize"}
-                            class="feature_item">自由な画面デザイン</a
-                                                              >
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Customize"
+                            }
+                            class="feature_item"
+                        >
+                            自由な画面デザイン
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                            "/Markdown"}
-                            class="feature_item">開発関連機能</a
-                                                                  >
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Markdown"
+                            }
+                            class="feature_item"
+                        >
+                            Markdown/HTML編集
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                            "/IdeaProcessor"}
-                            class="feature_item">アイデアプロセッサ</a
-                                                              >
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Coding"
+                            }
+                            class="feature_item"
+                        >
+                            開発関連機能
+                        </a>
+                        <a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/IdeaProcessor"
+                            }
+                            class="feature_item"
+                        >
+                            アイデアプロセッサ
+                        </a>
                     </div>
                 </div>
+                <a href="https://github.com/DroicheadNua/MirrorShard_2/releases/latest">
+                    Download
+                </a>
                 <a
-                    href="https://github.com/DroicheadNua/MirrorShard_2/releases/latest"
-                    >Download</a
-                                 >
-                <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/docs/`}>Docs</a>
+                    href={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/docs/`}
+                >
+                    Docs
+                </a>
                 <a href={`${baseUrl}/Blog/`}>Blog</a>
             </nav>
         </div>
@@ -62,35 +98,40 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
             <div class="container">
                 <h1>MirrorShard 2</h1>
                 <p style="text-align: center">
-                    没入型ライティングエディタの進化形。<br
-                                          />AIと共に、物語を紡ごう。
+                    没入型ライティングエディタの進化形。
+                    <br />
+                    AIと共に、物語を紡ごう。
                 </p>
 
                 <div class="hero-image">
                     <img
                         src={`${baseUrl}/img/ScreenShot01.jpg`}
-                    alt="MirrorShard 2 Screenshot"
+                        alt="MirrorShard 2 Screenshot"
                     />
                 </div>
 
                 <div class="cta-buttons">
-                                <p
-                style="font-size: 1.8em;text-align: center;font-weight: bolder;font-family: Orbitron;-webkit-text-stroke: 1px green;"
-                >
-                Download Link
-            </p>
+                    <p style="font-size: 1.8em;text-align: center;font-weight: bolder;font-family: Orbitron;-webkit-text-stroke: 1px green;">
+                        Download Link
+                    </p>
                     <a
                         href="https://github.com/DroicheadNua/MirrorShard_2/releases/latest"
-                        class="btn primary">GitHub (Win/Mac)</a
-                                                                         >
-                     <a
+                        class="btn primary"
+                    >
+                        GitHub (Win/Mac/Linux)
+                    </a>
+                    <!-- <a
                         href="https://www.vector.co.jp/soft/winnt/writing/se528545.html"
-                        class="btn primary">Vector (Win)</a
-                                                                         >                   
+                        class="btn primary"
+                    >
+                        Vector (Win)
+                    </a> -->
                     <a
                         href="https://github.com/DroicheadNua/MirrorShard_2"
-                        class="btn secondary">Repository</a
-                                                        >
+                        class="btn secondary"
+                    >
+                        Repository
+                    </a>
                 </div>
             </div>
         </section>
@@ -105,19 +146,21 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
                 target="_blank"
                 rel="noopener noreferrer"
                 style="font-style: italic;text-decoration: underline;display: block; width: fit-content; margin: 0 auto;"
-                >日本語小説エディター「MirrorShard」が「Tauri」で生まれ変わった！ 軽量・高速に</a
-                                                                    >
-            <p
-                style="font-size: 1.8em;text-align: center;font-weight: bolder;font-family: Orbitron;-webkit-text-stroke: 1px green;"
-                >
+            >
+                日本語小説エディター「MirrorShard」が「Tauri」で生まれ変わった！
+                軽量・高速に
+            </a>
+            <p style="font-size: 1.8em;text-align: center;font-weight: bolder;font-family: Orbitron;-webkit-text-stroke: 1px green;">
                 Features
             </p>
             <div class="features">
                 <a
-                    href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                    "/immersive"}
+                    href={
+                        import.meta.env.BASE_URL.replace(/\/$/, "") +
+                        "/immersive"
+                    }
                     class="main-card"
-                    >
+                >
                     <h3>Immersive Writing</h3>
                     <p>
                         ミニマルなUIとBGM・タイプ音で、没入感の高い執筆体験を実現。
@@ -130,7 +173,7 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
                 <a
                     href={import.meta.env.BASE_URL.replace(/\/$/, "") + "/AI"}
                     class="main-card"
-                    >
+                >
                     <h3>AI Assistant</h3>
                     <p>
                         AIチャットウィンドウに加え、メインエディタにもAI機能を搭載。
@@ -143,37 +186,61 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
             </div>
             <div class="features">
                 <a
-                    href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                    "/Customize"}
+                    href={
+                        import.meta.env.BASE_URL.replace(/\/$/, "") +
+                        "/Customize"
+                    }
                     class="main-card"
-                    >
+                >
                     <h3>Highly Customizable</h3>
                     <p>画面の配色や背景画像を自由にカスタマイズ可能。</p>
                     <img src={`${baseUrl}/img/ScreenShot02.jpg`} alt="sc02" />
                 </a>
                 <a
-                    href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                    "/Markdown"}
+                    href={
+                        import.meta.env.BASE_URL.replace(/\/$/, "") +
+                        "/Markdown"
+                    }
                     class="main-card"
-                    >
+                >
                     <h3>Markdown/HTML Edit</h3>
                     <p>
                         マークダウン/HTMLプレビューウィンドウを搭載、マークダウン・HTMLエディタとしても運用可能。
                     </p>
-                    <p>このサイトもMirrorShard 2で作成されています。</p>
+                    <p>このサイトの作成にも使用しました。</p>
                     <img src={`${baseUrl}/img/ScreenShot04.jpg`} alt="sc03" />
                 </a>
             </div>
-            <div class="features" style="max-width: 50%;align-items: center">
+            <!-- <div class="features" style="max-width: 50%;align-items: center"> -->
+            <div class="features">
                 <a
-                    href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                    "/IdeaProcessor"}
+                    href={
+                        import.meta.env.BASE_URL.replace(/\/$/, "") +
+                        "/IdeaProcessor"
+                    }
                     class="main-card"
-                    >
+                >
                     <h3>Idea Processor</h3>
-                    <p>ノードベースのアイデアプロセッサに、階層構造のデータ管理機能を統合。</p>
+                    <p>
+                        ノードベースのアイデアプロセッサに、階層構造のデータ管理機能を統合。
+                    </p>
                     <p>発想支援からデータ管理まで、幅広い運用が可能。</p>
                     <img src={`${baseUrl}/img/ScreenShot05.jpg`} alt="sc02" />
+                </a>
+                <a
+                    href={
+                        import.meta.env.BASE_URL.replace(/\/$/, "") + "/Coding"
+                    }
+                    class="main-card"
+                >
+                    <h3>Coding</h3>
+                    <p>
+                        MirrorShard2は文書執筆用のエディタですが、コードエディタモードや内蔵ターミナルなど、開発用の機能も備えています。
+                    </p>
+                    <p>
+                        本格的な開発には向きませんが、創作物のGit管理や簡単なコーディング程度なら対応可能です。
+                    </p>
+                    <img src={`${baseUrl}/img/md02.jpg`} alt="md02" />
                 </a>
             </div>
         </section>
@@ -259,7 +326,9 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
         border-radius: 12px;
         border: 1px solid #007700;
         box-shadow: 0 0 20px rgba(0, 250, 50, 0.5);
-        transition: transform 0.2s, box-shadow 0.2s;
+        transition:
+            transform 0.2s,
+            box-shadow 0.2s;
     }
     .main-card:hover {
         transform: translateY(-5px);
@@ -297,21 +366,23 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
 </style>
 
 <script>
-    document.addEventListener('astro:page-load', () => {
-        const featurepulldown = document.querySelector('header #feature_pulldown');
-        const featuremenu = document.querySelector('header #feature_menu');
+    document.addEventListener("astro:page-load", () => {
+        const featurepulldown = document.querySelector(
+            "header #feature_pulldown",
+        );
+        const featuremenu = document.querySelector("header #feature_menu");
 
         // 要素が存在する場合のみリスナーを登録（エラー防止）
         if (featurepulldown && featuremenu) {
-            featurepulldown.addEventListener('click', (e) => {
+            featurepulldown.addEventListener("click", (e) => {
                 e.stopPropagation();
-                featuremenu.classList.toggle('hidden');
+                featuremenu.classList.toggle("hidden");
             });
 
             // ウィンドウのどこかをクリックしたら、メニューを閉じる
-            window.addEventListener('click', () => {
-                if (!featuremenu.classList.contains('hidden')) {
-                    featuremenu.classList.add('hidden');
+            window.addEventListener("click", () => {
+                if (!featuremenu.classList.contains("hidden")) {
+                    featuremenu.classList.add("hidden");
                 }
             });
         }

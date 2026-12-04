@@ -6,48 +6,84 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
 <Layout title="Appearance and Customization">
     <header>
         <div class="container nav-wrapper">
-            <a href={baseUrl} class="logo" style="font-family: 'Orbitron';"
-                >[ Back to Home ]</a
-            >
+            <a href={baseUrl} class="logo" style="font-family: 'Orbitron';">
+                [ Back to Home ]
+            </a>
             <nav>
-                <a href={import.meta.env.BASE_URL.replace(/\/$/, "") + "/About"}
-                    >About</a
+                <a
+                    href={
+                        import.meta.env.BASE_URL.replace(/\/$/, "") + "/About"
+                    }
                 >
+                    About
+                </a>
                 <div id="headerfeature">
                     <button id="feature_pulldown">Features</button>
                     <div id="feature_menu" class="hidden">
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/immersive"}
-                            class="feature_item">没入感と縦書き</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/immersive"
+                            }
+                            class="feature_item"
                         >
+                            没入感と縦書き
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/AI"}
-                            class="feature_item">多彩なAI機能</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/AI"
+                            }
+                            class="feature_item"
                         >
+                            多彩なAI機能
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/Customize"}
-                            class="feature_item">自由な画面デザイン</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Customize"
+                            }
+                            class="feature_item"
                         >
+                            自由な画面デザイン
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                                "/Markdown"}
-                            class="feature_item">開発関連機能</a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Markdown"
+                            }
+                            class="feature_item"
                         >
+                            Markdown/HTML編集
+                        </a>
                         <a
-                            href={import.meta.env.BASE_URL.replace(/\/$/, "") +
-                            "/IdeaProcessor"}
-                            class="feature_item">アイデアプロセッサ</a
-                                                                >
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/Coding"
+                            }
+                            class="feature_item"
+                        >
+                            開発関連機能
+                        </a>
+                        <a
+                            href={
+                                import.meta.env.BASE_URL.replace(/\/$/, "") +
+                                "/IdeaProcessor"
+                            }
+                            class="feature_item"
+                        >
+                            アイデアプロセッサ
+                        </a>
                     </div>
                 </div>
+                <a href="https://github.com/DroicheadNua/MirrorShard_2/releases/latest">
+                    Download
+                </a>
                 <a
-                    href="https://github.com/DroicheadNua/MirrorShard_2/releases/latest"
-                    >Download</a
+                    href={`${import.meta.env.BASE_URL.replace(/\/$/, "")}/docs/`}
                 >
-                <a href={`${import.meta.env.BASE_URL.replace(/\/$/, '')}/docs/`}>Docs</a>
+                    Docs
+                </a>
                 <a href={`${baseUrl}/Blog/`}>Blog</a>
             </nav>
         </div>
@@ -109,7 +145,7 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
 <script>
     document.addEventListener("astro:page-load", () => {
         const featurepulldown = document.querySelector(
-            "header #feature_pulldown"
+            "header #feature_pulldown",
         );
         const featuremenu = document.querySelector("header #feature_menu");
 
